@@ -1,0 +1,3 @@
+[
+{"id":4099451591,"pr":1,"user":"Copilot","path":"AGENTS.md","line":20,"commit_id":"c32e24845d65fdac8d36adcf6b745177d50149e9","in_reply_to_id":null,"created_at":"2026-09-24T23:19:30Z","updated_at":"2026-09-24T23:19:30Z","html_url":"https://github.com/tobi/disktree/pull/1#discussion_r4099451591","body":"The public README still describes `make install` as installing three Linux/XDG files under `~/.local` and requires Wayland/X11/Vulkan. With this platform-specific target, those instructions are false on macOS; please update the user-facing install and platform requirements to cover the app bundle and the `APPLICATIONS`/`BINDIR` overrides."}
+]
